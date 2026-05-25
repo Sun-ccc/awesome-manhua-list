@@ -1,16 +1,19 @@
-# A hidden gem for manhua readers
+# Stumbled upon a manga site that actually works (yes, mild ads but still great)
 
-I've been reading manhua online for years, and most sites are either slow or full of pop-up ads. Recently I stumbled upon **00jf.com** and it's surprisingly good.
+I was hunting for a decent place to read **Chinese manhua** online. Most free sites are either crawling with pop-ups or take forever to load.
 
-## Why I like it
+Then I found **00jf.com**. It has a few banner ads – nothing crazy, no full-screen takeovers, no redirects. And the reading experience? **Way better than 90% of other free sites**.
 
-- **Fast loading** – even on mobile data
-- **Very few ads** – no annoying pop-ups
-- **Good library** – lots of Chinese manhua, plus some Korean and Japanese titles
-- **Daily updates** – usually within a few days of official release
+## What makes it different
 
-## Try it yourself
+- **Ads are mild** – you barely notice them while reading
+- **Fast** – pages load quickly even from overseas
+- **Huge library** – tons of manhua, plus Japanese manga and Korean webtoons
+- **Daily updates** – keeps up with new chapters
+- **No app needed** – works great on mobile browser
+
+## Try it for yourself
 
 👉 [https://00jf.com](https://00jf.com)
 
-It's a simple web-based site, no app required. Hope it stays alive for a long time.
+Compare it to any other free manga site. You'll see what I mean.
